@@ -1,6 +1,6 @@
 ## BME AUT's course
 
-* [lecture & lab material from 2017 fall](github.com/bmeaut/python_nlp_2017_fall)
+* [lecture & lab material from 2017 fall](http://github.com/bmeaut/python_nlp_2017_fall)
 
 ## Stanford NLP courses
 
