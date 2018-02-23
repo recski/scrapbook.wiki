@@ -1,6 +1,6 @@
 # Learning Python
 
-* [BME AUT's course material](github.com/bmeaut/python_nlp_2017_fall)
+* [BME AUT's course material](http://github.com/bmeaut/python_nlp_2017_fall)
 * [More introductory material by AUT faculty, for a much longer course, python 2.x](http://sandbox.hlt.bme.hu/~recski/stuff/python_academy_weeks_1_2.zip) 
 _NOTE: we'll move this to a public github repository very soon (damned if I don't)_
 * [Material for non-engineers (SOTE EKK course, 2016, in Hungarian)](https://github.com/bmeaut/bit2_programozas)
